@@ -1,0 +1,16 @@
+C:\Users\user\source\repos\tarasov3\tarasov3\bin\Debug\net10.0\tarasov3.exe
+C:\Users\user\source\repos\tarasov3\tarasov3\bin\Debug\net10.0\tarasov3.deps.json
+C:\Users\user\source\repos\tarasov3\tarasov3\bin\Debug\net10.0\tarasov3.runtimeconfig.json
+C:\Users\user\source\repos\tarasov3\tarasov3\bin\Debug\net10.0\tarasov3.runtimeconfig.dev.json
+C:\Users\user\source\repos\tarasov3\tarasov3\bin\Debug\net10.0\tarasov3.dll
+C:\Users\user\source\repos\tarasov3\tarasov3\bin\Debug\net10.0\tarasov3.pdb
+C:\Users\user\source\repos\tarasov3\tarasov3\obj\Debug\net10.0\tarasov3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\source\repos\tarasov3\tarasov3\obj\Debug\net10.0\tarasov3.AssemblyInfoInputs.cache
+C:\Users\user\source\repos\tarasov3\tarasov3\obj\Debug\net10.0\tarasov3.AssemblyInfo.cs
+C:\Users\user\source\repos\tarasov3\tarasov3\obj\Debug\net10.0\tarasov3.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\tarasov3\tarasov3\obj\Debug\net10.0\tarasov3.dll
+C:\Users\user\source\repos\tarasov3\tarasov3\obj\Debug\net10.0\refint\tarasov3.dll
+C:\Users\user\source\repos\tarasov3\tarasov3\obj\Debug\net10.0\tarasov3.pdb
+C:\Users\user\source\repos\tarasov3\tarasov3\obj\Debug\net10.0\tarasov3.genruntimeconfig.cache
+C:\Users\user\source\repos\tarasov3\tarasov3\obj\Debug\net10.0\ref\tarasov3.dll
+C:\Users\user\source\repos\tarasov3\tarasov3\obj\Debug\net10.0\tarasov3.csproj.Up2Date
